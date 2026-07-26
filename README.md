@@ -32,7 +32,7 @@ graph TD
     
     A --> B
     B --> C
-    C --> Hardware[STM32F439ZI]
+    C --> Hardware[STM32F413ZH]
 ```
 
 * **Capa 1 (Mapeo de Hardware):** Inicialización de periféricos generada por el `.ioc` y configuración de registros.
